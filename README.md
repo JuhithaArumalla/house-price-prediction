@@ -4,6 +4,9 @@
 An end-to-end machine learning application that predicts residential property prices based on location, square footage, number of bedrooms (BHK), and bathrooms.
 
 The application integrates a trained machine learning model with a Flask REST API and an interactive web interface. The model is trained on residential property data from Bengaluru, India.
+## Application Demo
+
+![House Price Prediction Application](demo.png)
 
 ## Technologies Used
 - Python
